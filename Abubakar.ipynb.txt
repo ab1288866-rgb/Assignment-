@@ -1,0 +1,335 @@
+{
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "id": "0fc7c649-7879-4344-b0f5-2ac1e42bdd76",
+      "metadata": {
+        "id": "0fc7c649-7879-4344-b0f5-2ac1e42bdd76",
+        "outputId": "43a32408-8fd7-4489-8012-81518fb42a75",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "2\n",
+            "6\n",
+            "10\n",
+            "14\n",
+            "18\n",
+            "22\n",
+            "26\n",
+            "30\n"
+          ]
+        }
+      ],
+      "source": [
+        "for f in range(2, 31, 4):\n",
+        "    print(f)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 2,
+      "id": "c16dab0d-1655-4fa5-a669-810a6dce6ec2",
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "c16dab0d-1655-4fa5-a669-810a6dce6ec2",
+        "outputId": "84d6728d-8759-4e1b-cf8d-6eaa926229a0"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "ALI \n",
+            "HANZLA\n",
+            "FARHAN\n"
+          ]
+        }
+      ],
+      "source": [
+        "names = ['ali ', 'hanzla', 'farhan']\n",
+        "for name in names:\n",
+        "    print(name.upper())"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "id": "0bdfede6-965c-4fff-ac83-4c30c93a7222",
+      "metadata": {
+        "id": "0bdfede6-965c-4fff-ac83-4c30c93a7222",
+        "outputId": "64e6f593-e47e-41dc-d9a4-be5e9dfcda08"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "10\n",
+            "9\n",
+            "8\n",
+            "7\n",
+            "6\n",
+            "5\n",
+            "4\n",
+            "3\n",
+            "2\n",
+            "1\n"
+          ]
+        }
+      ],
+      "source": [
+        "for f in range(10, 0, -1,):\n",
+        "    print(f)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 3,
+      "id": "26a2b4c0-b3b3-4a24-961a-11250693c175",
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "26a2b4c0-b3b3-4a24-961a-11250693c175",
+        "outputId": "0d642efb-a167-423e-cdb0-35abc729b762"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "21\n",
+            "15\n",
+            "18\n"
+          ]
+        }
+      ],
+      "source": [
+        "numbers = [1, 19, 21, 15, 18]\n",
+        "for num in numbers:\n",
+        "    if num % 3 == 0:\n",
+        "        print(num)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for i in range(1, 11):\n",
+        "    print(i ** 2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "lGFzuOuRw32N",
+        "outputId": "374f8fc3-7d33-43a6-bcdd-a2c080d55688"
+      },
+      "id": "lGFzuOuRw32N",
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1\n",
+            "4\n",
+            "9\n",
+            "16\n",
+            "25\n",
+            "36\n",
+            "49\n",
+            "64\n",
+            "81\n",
+            "100\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "celsius_temps = [0, 10, 20, 50]\n",
+        "for c in celsius_temps:\n",
+        "    f = (c * 9/5) + 32\n",
+        "    print(f\"{c}°C is {f}°F\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "o8tijdva0ZRX",
+        "outputId": "9244daff-4b76-40af-b07a-66135cc64796"
+      },
+      "id": "o8tijdva0ZRX",
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "0°C is 32.0°F\n",
+            "10°C is 50.0°F\n",
+            "20°C is 68.0°F\n",
+            "50°C is 122.0°F\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for i in range(1, 11):\n",
+        "    print(f\"6 x {i} = {6 * i}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qTYxUZ8t0dON",
+        "outputId": "8a8f5707-d1ca-4707-9bcb-dac8532976cb"
+      },
+      "id": "qTYxUZ8t0dON",
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "6 x 1 = 6\n",
+            "6 x 2 = 12\n",
+            "6 x 3 = 18\n",
+            "6 x 4 = 24\n",
+            "6 x 5 = 30\n",
+            "6 x 6 = 36\n",
+            "6 x 7 = 42\n",
+            "6 x 8 = 48\n",
+            "6 x 9 = 54\n",
+            "6 x 10 = 60\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nums = [10, 20, 30, 40]\n",
+        "total = 0\n",
+        "for n in nums:\n",
+        "    total += n\n",
+        "print(\"Total Sum:\", total)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "DJNx9s-I0jNn",
+        "outputId": "969a1660-197a-4c5e-df36-c69792c2235b"
+      },
+      "id": "DJNx9s-I0jNn",
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Total Sum: 100\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "word = \"Python\"\n",
+        "for char in word:\n",
+        "    print(char)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "mwD68C910wJr",
+        "outputId": "5c4029b4-26bd-409b-8183-a1898f8658bd"
+      },
+      "id": "mwD68C910wJr",
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "P\n",
+            "y\n",
+            "t\n",
+            "h\n",
+            "o\n",
+            "n\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "words = [\"apple\", \"banana\", \"Orange\", \"strawberry\", \"fruits\"]\n",
+        "for w in words:\n",
+        "    if len(w) > 5:\n",
+        "        print(w)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "0Q9h1BAT02nE",
+        "outputId": "45cbb1d5-86e2-47a2-8622-7f079d6052b0"
+      },
+      "id": "0Q9h1BAT02nE",
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "banana\n",
+            "Orange\n",
+            "strawberry\n",
+            "fruits\n"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3 (ipykernel)",
+      "language": "python",
+      "name": "python3"
+    },
+    "language_info": {
+      "codemirror_mode": {
+        "name": "ipython",
+        "version": 3
+      },
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "nbconvert_exporter": "python",
+      "pygments_lexer": "ipython3",
+      "version": "3.12.4"
+    },
+    "colab": {
+      "provenance": []
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 5
+}
